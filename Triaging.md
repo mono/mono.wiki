@@ -4,14 +4,16 @@
 1. Issue has no **Assignee** unless someone is actively working on the issue.
 1. Set **Milestone** to *Future*, unless you can commit you can resolve the issue in the specific milestone.
 1. Each issue has no or exactly one [[issue type|Labels-Guide#issue-type]] label (`enhancement`, `documentation`, ` flaky bug`, ` question`).
-1. Use `good first issue` label with a quick note about next steps/complexity of the issue.
+1. Use `good first issue` label with a quick note about next steps/complexity of the issue if you think it's a good task for someone new to Mono.
 1. Don't be afraid to say no, or close issues - just explain why and be polite.
 1. Don't be afraid to be wrong - just be flexible when new information appears.
-1. Explicitly [mention](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-people-and-teams) relevant users when you think the issue needs their attention.
+1. Explicitly [@mention](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-people-and-teams) relevant users when you think the issue needs their attention.
 
 Feel free to use other [[labels|Labels-Guide]] if it helps your triage efforts (e.g. `needs more info`, `os-linux`). However, the labels are designed to help classify the issue not pollute it with redundant information.
 
 # Motivation
+
+Each rule above has a certain motivation behind it:
 
 1. Issues with multiple areas have a loose responsibility (everyone blames the other side) and issues are double counted in reports.
 1. Observation is that contributors are less likely to grab assigned issues, no matter what the repo rules say.
