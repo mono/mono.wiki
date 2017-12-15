@@ -8,6 +8,7 @@
 1. Don't be afraid to say no, or close issues - just explain why and be polite.
 1. Don't be afraid to be wrong - just be flexible when new information appears.
 1. Explicitly [@mention](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-people-and-teams) relevant users when you think the issue needs their attention.
+1. Keep all Mono and Mono submodules related issues in this repo.
 
 Feel free to use other [[labels|Labels-Guide]] if it helps your triage efforts (e.g. `needs more info`, `os-linux`). However, the labels are designed to help classify the issue not pollute it with redundant information.
 
@@ -23,3 +24,4 @@ Each rule above has a certain motivation behind it:
 1. The issue can be reopened anytime and at the same time keeping only relevant issues open helps prioritization.
 1. One can look at the issue as a conversation. Being wrong can still help to move the conversation forward.
 1. It's good practice to use the /cc syntax (an abbreviation for carbon copy) to include people in issues because many subscribe using Not Watching option.
+1. Keeping all issues in one place makes them easier to manage.
