@@ -14,10 +14,13 @@ For large source code areas we have we use hierarchical labels and the most spec
 ### Issue Type
 When no Issue Type label is used we assume the issue is a bug and we don't have a special label for it. For the rest, we use following labels to classify the type of the issue.
 
+in recent versions.
+
+  * [documentation](https://github.com/mono/mono/labels/documentation): Issues related to documentation (e.g. incorrect documentation).
   * [enhancement](https://github.com/mono/mono/labels/enhancement): Improvements (e.g. performance, functionality, etc.)
   * [flaky bug](https://github.com/mono/mono/labels/flaky%20bug): Bugs in the tests or user code which are hard to reproduce.
-  * [documentation](https://github.com/mono/mono/labels/documentation): Issues related to documentation (e.g. incorrect documentation).
   * [question](https://github.com/mono/mono/labels/question): Questions about the product, source code, etc.
+  * [regression](https://github.com/mono/mono/labels/regression): Functional or performance regression introduced in recent versions. 
   * [test enhancement](https://github.com/mono/mono/labels/test-enhancement): Improvements in the tests for a specific part (e.g. improving test coverage).
 
 ## Others
