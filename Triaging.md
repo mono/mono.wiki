@@ -5,7 +5,7 @@ The goal of triaging is to manage issues queue to have relevant information abou
 1. Each issue has exactly one `area-*` label.
 1. An issue has no **Assignee** unless someone is actively working on the issue.
 1. Set **Milestone** to *Future*, unless you can commit you can resolve the issue in the specific milestone.
-1. Each issue has no or exactly one [[issue type|Labels-Guide#issue-type]] label (`enhancement`, `documentation`, ` flaky bug`, `question`).
+1. Each issue has no or exactly one [[issue type|Labels-Guide#issue-type]] label (`enhancement`, `documentation`, ` flaky bug`, `regression`, `question`).
 1. Use `good first issue` label with a quick note about next steps or complexity of the issue if you think it's a good task for someone new to Mono.
 1. Don't be afraid to say no, or close issues - just explain why and be polite.
 1. Don't be afraid to be wrong - just be flexible when new information appears.
