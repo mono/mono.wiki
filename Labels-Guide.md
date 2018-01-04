@@ -1,15 +1,17 @@
-We use GitHub [labels](https://github.com/mono/mono/labels) on our issues in order to classify them. Whenever they use same colour it's because they are intended to be used at most once per issue.
+We use GitHub [labels](https://github.com/mono/mono/labels) on our issues in order to classify them. Whenever they use the same colour it's because they are intended to be used at most once per issue.
 
 When adding a new label talk to repo owners first, we want to keep the number of labels manageable therefore a new label should be added only when it's going to be used broadly.
 
 ## Categories
 
-We have the following mandatory categories per issue.
+We have the following mandatory categories per issue. See the [triaging guide](https://github.com/mono/mono/wiki/Triaging) for rules on how to apply them.
 
 ### Area
 These `area-*` labels (e.g. [area-Runtime: JIT](https://github.com/mono/mono/labels/area-Runtime%3A%20JIT)) call out the part of a logical unit of work or an assembly the issue applies to. In addition to labels per unit of code, we have a few other area labels: [area-Infrastructure](https://github.com/mono/mono/labels/area-Infrastructure), for issues that relate to our build or test infrastructure, and [area-General](https://github.com/mono/mono/labels/area-General) for issues that deal with the repository itself, our processes, etc.
 
 For large source code areas we have we use hierarchical labels and the most specific area is prefered over general (e.g. `area-Runtime: GC` instead of `area-Runtime`).
+
+Every issue has exactly one area label.
 
 ### Issue Type
 When no Issue Type label is used we assume the issue is a bug and we don't have a special label for it. For the rest, we use following labels to classify the type of the issue.
@@ -26,10 +28,10 @@ in recent versions.
 ## Others
 
 ### Platforms
-Any issue which is platform or architecture specific has one or more following labels applied. However, most of the reported issues are general and won't have any of them used.
+Any issue which is platform or architecture specific has one or more of the following labels applied. However, most of the reported issues are general and won't have any of them used.
 
 * `os-*` labels: Marks issues which are OS specific.
-* `arch-*` labels: Used for issue which specific to certain architecture (e.g. [arch-arm64](https://github.com/mono/mono/labels/arch-arm64)).
+* `arch-*` labels: Used for issues which are specific to a certain architecture (e.g. [arch-arm64](https://github.com/mono/mono/labels/arch-arm64)).
 
 
 ### Contributors
