@@ -31,7 +31,7 @@ Each issue has no or exactly one Issue Type label.
 Any issue which is platform or architecture specific has one or more of the following labels applied. However, most of the reported issues are general and won't have any of them used.
 
 * `os-*` labels: Marks issues which are OS specific.
-* `arch-*` labels: Used for issues which are specific to a certain architecture (e.g. [arch-arm64](https://github.com/mono/mono/labels/arch-arm64)).
+* `target-*` labels: Used for issues which are specific to a certain target architecture (e.g. [target-arm64](https://github.com/mono/mono/labels/target-arm64)).
 
 
 ### Contributors
