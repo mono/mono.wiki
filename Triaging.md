@@ -12,7 +12,7 @@ The goal of triaging is to manage the issues queue to have relevant information 
 1. Explicitly [@mention](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-people-and-teams) relevant users when you think the issue needs their attention.
 1. Keep all Mono and Mono submodules related issues in this repo.
 
-Feel free to use other [[labels|Labels-Guide]] if it helps your triage efforts (e.g. `arch-arm64` or `os-linux`). However, the labels are designed to help classify the issue not to pollute it with redundant information.
+Feel free to use other [[labels|Labels-Guide]] if it helps your triage efforts (e.g. `target-arm64` or `os-linux`). However, the labels are designed to help classify the issue not to pollute it with redundant information.
 
 # Motivation
 
