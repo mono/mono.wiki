@@ -4,13 +4,11 @@ Latest recommended build: [mono-wasm.zip](https://jenkins.mono-project.com/job/t
 
 ## CI
 
-Lane building master: (https://jenkins.mono-project.com/job/test-mono-mainline-wasm/)
-Lane building PRs: (https://jenkins.mono-project.com/view/Pull%20requests/job/test-mono-pull-request-wasm/)
-CI trigger message:
-```
-@monojenkins build wasm
+[master job](https://jenkins.mono-project.com/job/test-mono-mainline-wasm/)
 
-```
+[PR job](https://jenkins.mono-project.com/view/Pull%20requests/job/test-mono-pull-request-wasm/)
+
+CI trigger message: `@monojenkins build wasm`
 
 ## Build instructions
 
