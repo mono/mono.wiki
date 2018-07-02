@@ -1,6 +1,6 @@
 ## Releases
 
-Latest recommended build: [mono-wasm.zip](https://jenkins.mono-project.com/job/test-mono-mainline-webassembly/108/label=highsierra/Azure/processDownloadRequest/108/highsierra/sdks/wasm/mono-wasm-a14f41ca260.zip)
+Latest recommended build: [mono-wasm.zip](https://jenkins.mono-project.com/job/test-mono-mainline-wasm/466/label=ubuntu-1804-amd64/Azure/processDownloadRequest/466/ubuntu-1804-amd64/sdks/wasm/mono-wasm-f382b069151.zip)
 
 ## CI
 
@@ -13,3 +13,8 @@ CI trigger message: `@monojenkins build wasm`
 ## Build instructions
 
 Follow the instructions found in [Readme](https://github.com/mono/mono/blob/master/sdks/wasm/README.md)
+
+## Debugger
+
+Debugging can be done by following the crude instructions in the mono-wasm.zip README plus using the ws-proxy from this commit:  https://github.com/kumpera/ws-proxy/commit/66d6743359c55a6a56416e1b610b4cfc380380b7
+
