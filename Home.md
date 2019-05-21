@@ -8,7 +8,6 @@ The Mono project uses GitHub Wikis for GitHub documentation only. For general Mo
   * [[Pull Request Guide|Pull-Request-Guide]]
 
 ### Others
- * [[Git Tips & Tricks|Git-Tips]]
  * [[Useful Links|Useful-Links]]
 
 ### WebAssembly
