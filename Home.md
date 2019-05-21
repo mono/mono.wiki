@@ -5,6 +5,7 @@ The Mono project uses GitHub Wikis for GitHub documentation only. For general Mo
   * [[Triaging|Triaging]]
 
 ### Pull Requests
+  * [[Pull Request Guide|Pull-Request-Guide]]
 
 ### Others
  * [[Git Tips & Tricks|Git-Tips]]
