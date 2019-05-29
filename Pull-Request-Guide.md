@@ -25,4 +25,4 @@ Use [Squash and Merge](https://help.github.com/articles/about-pull-request-merge
 
 ## Old Pull Request Policy
 
-From time to time we will review older PR's (> 2 weeks) and check them for relevance.  If we find the PR is inactive or no longer applies, we will close it.  As the PR owner, you can simply resubmit if you feel your closed PR needs our attention.
+From time to time we will review older PR's (> 2 weeks) and check them for relevance.  If we find the PR is inactive or no longer applies, we will close it.  As the PR owner, you can simply reopen it if you feel your closed PR needs our attention.
