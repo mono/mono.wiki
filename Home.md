@@ -9,6 +9,3 @@ The Mono project uses GitHub Wikis for GitHub documentation only. For general Mo
 
 ### Others
  * [[Useful Links|Useful-Links]]
-
-### WebAssembly
- * [[WebAssembly Instructions and Releases]]
